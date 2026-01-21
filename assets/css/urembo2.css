@@ -1,0 +1,20 @@
+.Fruits{
+    background-color: chocolate;
+    border: 2px blue;
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    color: antiquewhite;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 25px;
+}
+.Cars{
+    background-color: blue;
+    border: 2px green;
+    text-align: center;
+    padding: 15px;
+    margin: 15px;
+    color: antiquewhite;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
